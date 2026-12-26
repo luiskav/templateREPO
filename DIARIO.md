@@ -5,10 +5,10 @@
 **Horas:** 
 
 **O que fiz:**
-- 
+- Como tinha formatado o computador, para começar voltei a instalar o VS code, o python e o Git
 
 **O que aprendi:**
-- 
+-  Estive a estudar
 
 **O que me bloqueou:**
 -
