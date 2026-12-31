@@ -12,3 +12,13 @@
 
 **O que me bloqueou:**
 -
+
+## 31/12/2026
+
+**Horas:** 
+5h
+**O que fiz:**
+- Acabei o estudo no learngitbranching
+
+**O que aprendi:**
+- Aprendi a fazer commits, branches, merge, rebase, clone, fetch, pull e push
